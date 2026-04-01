@@ -6,7 +6,7 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "@bytecodealliance/jco": "^1.15.0",
+    "@bytecodealliance/jco": "^1.17.0",
     "execa": "^9.6.0",
     "typescript": "^5.9.2"
   }
